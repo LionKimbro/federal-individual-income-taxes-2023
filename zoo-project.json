@@ -1,0 +1,13 @@
+{
+  "zookeep-project-guid": "2f9c5940-22ae-4b68-8b3f-78e418a280f6",
+  "name": "federal-individual-income-taxes-2023",
+  "repo-type": "python-2026-03",
+  "license": "CC0-1.0",
+  "repository": {
+    "name": "federal-individual-income-taxes-2023",
+    "visibility": "public"
+  },
+  "python-package": {
+    "name": "federalindividualincometaxes2023"
+  }
+}
